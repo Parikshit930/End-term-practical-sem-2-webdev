@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #192230;
+  background: linear-gradient(135deg, #f4f7fb 0%, #e8f2ef 48%, #fff7ea 100%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(1080px, calc(100vw - 32px));
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 56px 0;
+  display: grid;
+  gap: 28px;
+  align-content: center;
+}
+
+.intro-panel {
+  padding: 32px;
+  border: 1px solid rgba(25, 34, 48, 0.1);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 22px 60px rgba(25, 34, 48, 0.09);
+}
+
+.eyebrow,
+.level-label {
+  margin: 0;
+  color: #11665c;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 10px 0 12px;
+  font-size: clamp(2rem, 5vw, 4.4rem);
+  line-height: 0.98;
+  letter-spacing: 0;
+}
+
+.intro-panel p:last-child {
+  max-width: 660px;
+  margin: 0;
+  color: #4b5563;
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.component-tree {
+  display: grid;
+  gap: 16px;
+}
+
+.tree-level {
+  position: relative;
+  border: 1px solid rgba(25, 34, 48, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 14px 42px rgba(25, 34, 48, 0.08);
+}
+
+.provider-level {
+  padding: 24px;
+  border-left: 6px solid #2176ae;
+}
+
+.branch-level {
+  margin-left: clamp(18px, 5vw, 72px);
+  padding: 24px;
+  border-left: 6px solid #e0a21b;
+}
+
+.child-level {
+  margin-top: 20px;
+  padding: 24px;
+  border-left: 6px solid #2f8f5b;
+  background: #ffffff;
+}
+
+.tree-level strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 1.15rem;
+}
+
+.student-details {
+  margin: 22px 0 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.student-details div {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #d8e3dc;
+  border-radius: 8px;
+  background: #f7fbf8;
+}
+
+.student-details dt {
+  margin-bottom: 6px;
+  color: #64748b;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.student-details dd {
+  margin: 0;
+  color: #162033;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    width: min(100% - 24px, 1080px);
+    padding: 24px 0;
+  }
+
+  .intro-panel,
+  .provider-level,
+  .branch-level,
+  .child-level {
+    padding: 20px;
+  }
+
+  .branch-level {
+    margin-left: 0;
+  }
+
+  .student-details {
+    grid-template-columns: 1fr;
+  }
+}
